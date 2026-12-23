@@ -5,7 +5,7 @@ Welcome to the official documentation for **synthetiq-book-kit** (`dev.synthetiq
 - **Repository**: [verizonkert/synthetiq_book-kit](https://github.com/verizonkert/synthetiq_book-kit)
 - **License**: Apache License 2.0
 - **Source Catalog**: [Synthetiq-HQ/synthetiq-manga-sources](https://github.com/Synthetiq-HQ/synthetiq-manga-sources) ([Invites — Synthetiq](https://synthetiq.uk/invite/books))
-- **Synthetiq**: [Synthetiq · GitHub](https://github.com/Synthetiq-HQ) · [synthetiq.uk](https://synthetiq.uk/)
+- **Synthetiq**: [Synthetiq · GitHub](https://github.com/Synthetiq-HQ) · [synthetiq.uk](https://synthetiq.uk/) · [Synthetiq Books (iOS App Store)](https://apps.apple.com/us/app/synthetiq-books/id6792601257)
 
 > **Terminology Note:** In the Synthetiq ecosystem and `synthetiq-book-kit`, what other readers call an **"extension"** is referred to as a **"module"** (`ModuleManifest`, `SynthetiqModule`, `modules/<slug>/`).
 

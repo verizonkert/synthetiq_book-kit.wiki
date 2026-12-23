@@ -4,6 +4,7 @@ All modules are loaded dynamically at runtime from the official source repositor
 
 - **Synthetiq Organization**: [Synthetiq · GitHub](https://github.com/Synthetiq-HQ)
 - **Synthetiq Website**: [synthetiq.uk](https://synthetiq.uk/)
+- **Official iOS App**: [Synthetiq Books — App Store](https://apps.apple.com/us/app/synthetiq-books/id6792601257)
 - **GitHub Repository**: [Synthetiq-HQ/synthetiq-manga-sources](https://github.com/Synthetiq-HQ/synthetiq-manga-sources)
 - **Default `repoUrl` in `BookKit`**: `https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main`
 - **Source Invite Link**: [Invites — Synthetiq](https://synthetiq.uk/invite/books)
