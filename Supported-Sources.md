@@ -2,9 +2,13 @@
 
 All modules are loaded dynamically at runtime from the official source repository:
 
+- **Synthetiq Organization**: [Synthetiq · GitHub](https://github.com/Synthetiq-HQ)
+- **Synthetiq Website**: [synthetiq.uk](https://synthetiq.uk/)
 - **GitHub Repository**: [Synthetiq-HQ/synthetiq-manga-sources](https://github.com/Synthetiq-HQ/synthetiq-manga-sources)
 - **Default `repoUrl` in `BookKit`**: `https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main`
 - **Source Invite Link**: [Invites — Synthetiq](https://synthetiq.uk/invite/books)
+
+> **Note:** In this ecosystem, extensions are referred to as **modules** (`modules/<slug>/manifest.json` + `index.js`).
 
 The repository currently contains **48** modules across 4 content types (`37` `pageImages`, `4` `text`, `4` `audio`, `3` `publication`).
 

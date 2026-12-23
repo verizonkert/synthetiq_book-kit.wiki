@@ -2,6 +2,10 @@
 
 **synthetiq-book-kit** (`dev.synthetiq.bookkit`) is a lightweight Android Kotlin library that dynamically loads and executes JavaScript source modules from [Synthetiq-HQ/synthetiq-manga-sources](https://github.com/Synthetiq-HQ/synthetiq-manga-sources) inside any Android app—without bundling any scraped site code or requiring a separate reader app.
 
+## Terminology: Extensions = Modules
+
+In `synthetiq-book-kit` and [Synthetiq-HQ/synthetiq-manga-sources](https://github.com/Synthetiq-HQ/synthetiq-manga-sources), **extensions are referred to as modules** (e.g., `ModuleManifest`, `ModuleLimits`, `globalThis.SynthetiqModule`, and `modules/<slug>/`). Whenever this documentation says **module** (or **source**), it means the equivalent of an extension in Mihon/Tachiyomi-style ecosystems.
+
 ## Why BookKit?
 
 - **Zero bundled sources**: The library contains only the runtime engine. Source modules are fetched dynamically at runtime from any compatible GitHub/HTTP(S) repository or local directory.
